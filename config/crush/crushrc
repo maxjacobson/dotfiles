@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+option auto-lsp false
